@@ -59,7 +59,7 @@ gpt_model = GPT4All(r"C:\Users\ACER\Desktop\HimangiPython\Llama-3.2-3B-Instruct-
 print("GPT4All model loaded.")
 
 # -------------------------------
-# Step 6: Function to answer questions
+# Step 6: Function to answer the input questions
 # -------------------------------
 def ask_question(query, top_k=3):
     # Embed the query
